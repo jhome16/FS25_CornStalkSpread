@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="csp_modName" text="Разбрасывание Стеблей Кукурузы" />
+		<text name="csp_summary" text="Измельчённая солома и стебли кукурузы остаются на поле как настоящий материал, когда измельчитель соломы комбайна включён." />
+	</texts>
+</l10n>

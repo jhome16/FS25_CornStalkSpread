@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="csp_modName" text="Espalhamento de Palha de Milho" />
+		<text name="csp_summary" text="A palha picada e os talos de milho ficam no campo como material real quando o picador de palha da colheitadeira está ligado." />
+	</texts>
+</l10n>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="csp_modName" text="Rozrzucanie Łodyg Kukurydzy" />
+		<text name="csp_summary" text="Rozdrobniona słoma i łodygi kukurydzy zostają na polu jako prawdziwy materiał, gdy rozdrabniacz słomy kombajnu jest włączony." />
+	</texts>
+</l10n>

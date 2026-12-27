@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="csp_modName" text="Corn Stalk Spread" />
+		<text name="csp_summary" text="Chopped straw and corn stalks are left on the field as real material when the combine's chopper is on." />
+	</texts>
+</l10n>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="csp_modName" text="Rozhoz Kukuřičných Stonků" />
+		<text name="csp_summary" text="Nadrcená sláma a kukuřičné stonky zůstávají na poli jako skutečný materiál, když je zapnutá drtička slámy kombajnu." />
+	</texts>
+</l10n>

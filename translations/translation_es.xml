@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="csp_modName" text="Esparcido de Cañas de Maíz" />
+		<text name="csp_summary" text="La paja picada y las cañas de maíz quedan en el campo como material real cuando el picador de la cosechadora está activado." />
+	</texts>
+</l10n>

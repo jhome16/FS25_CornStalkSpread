@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="csp_modName" text="Spargimento Stocchi di Mais" />
+		<text name="csp_summary" text="La paglia trinciata e gli stocchi di mais restano nel campo come materiale reale quando il trinciapaglia della mietitrebbia è attivo." />
+	</texts>
+</l10n>

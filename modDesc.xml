@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="117">
+
+    <author>jhome</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Corn Stalk Spread</en>
+        <de>Maisstängel-Verteilung</de>
+        <fr>Répartition Des Tiges De Maïs</fr>
+        <es>Esparcido de Cañas de Maíz</es>
+        <it>Spargimento Stocchi di Mais</it>
+        <pl>Rozrzucanie Łodyg Kukurydzy</pl>
+        <cz>Rozhoz Kukuřičných Stonků</cz>
+        <ru>Разбрасывание Стеблей Кукурузы</ru>
+        <br>Espalhamento de Palha de Milho</br>
+        <nl>Maisstengels Verspreiden</nl>
+        <tr>Mısır Sapı Serpme</tr>
+    </title>
+
+    <description>
+<en><![CDATA[
+Corn Stalk Spread.
+Chopped straw and corn stalks are left on the field as real material when the combine's chopper is on.
+
+- Corn: most of the stalks drop right at the header as it cuts, the rest is spread evenly behind the combine.
+- Other crops: chopped straw is spread evenly in a 5 m wide strip behind the combine.
+- Same material and amount the combine would put in a swath.
+- Mulchers leave the straw lying, so you can combine, mulch and then rake it into a windrow.
+- Raking harvested corn ground clears the corn head residue look.
+- Works with any combine, header, rake and mulcher, and in multiplayer.
+
+Settings such as the header share, the strip width and which crops are affected can be changed in modSettings/FS25_CornStalkSpread.xml.
+]]></en>
+<de><![CDATA[
+Maisstängel-Verteilung.
+Gehäckseltes Stroh und Maisstängel bleiben als echtes Material auf dem Feld liegen, wenn der Strohhäcksler des Mähdreschers eingeschaltet ist.
+
+- Mais: Der größte Teil der Stängel fällt direkt am Schneidwerk, während es schneidet, der Rest wird gleichmäßig hinter dem Mähdrescher verteilt.
+- Andere Früchte: Gehäckseltes Stroh wird gleichmäßig auf einem 5 m breiten Streifen hinter dem Mähdrescher verteilt.
+- Gleiches Material und gleiche Menge, die der Mähdrescher in einem Schwad ablegen würde.
+- Mulcher lassen das Stroh liegen, so kannst du dreschen, mulchen und es danach zu einem Schwad zusammenrechen.
+- Schwaden auf abgeerntetem Maisboden entfernt die Rückstände, die das Maisgebiss hinterlässt.
+- Funktioniert mit jedem Mähdrescher, Schneidwerk, Schwader und Mulcher sowie im Mehrspielermodus.
+
+Einstellungen wie der Anteil am Schneidwerk, die Streifenbreite und die betroffenen Früchte können in modSettings/FS25_CornStalkSpread.xml geändert werden.
+]]></de>
+<fr><![CDATA[
+Répartition Des Tiges De Maïs.
+La paille broyée et les tiges de maïs restent au champ comme vraie matière quand le broyeur de paille de la moissonneuse-batteuse est activé.
+
+- Maïs : la plupart des tiges tombent directement au cueilleur pendant la coupe, le reste est réparti uniformément derrière la moissonneuse.
+- Autres cultures : la paille broyée est répartie uniformément sur une bande de 5 m de large derrière la moissonneuse.
+- Même matière et même quantité que celle que la moissonneuse mettrait en andain.
+- Les broyeurs laissent la paille au sol, vous pouvez donc moissonner, broyer puis la mettre en andain avec un andaineur.
+- Andainer un champ de maïs récolté enlève l'aspect des résidus laissés par le cueilleur à maïs.
+- Fonctionne avec toutes les moissonneuses, coupes, andaineurs et broyeurs, et en multijoueur.
+
+Les réglages comme la part au cueilleur, la largeur de la bande et les cultures concernées se modifient dans modSettings/FS25_CornStalkSpread.xml.
+]]></fr>
+<es><![CDATA[
+Esparcido de Cañas de Maíz.
+La paja picada y las cañas de maíz quedan en el campo como material real cuando el picador de la cosechadora está activado.
+
+- Maíz: la mayor parte de las cañas cae directamente en el cabezal mientras corta, el resto se esparce de forma uniforme detrás de la cosechadora.
+- Otros cultivos: la paja picada se esparce de forma uniforme en una franja de 5 m de ancho detrás de la cosechadora.
+- El mismo material y la misma cantidad que la cosechadora dejaría en una hilera.
+- Las trituradoras dejan la paja en el suelo, así que puedes cosechar, triturar y después rastrillarla en una hilera.
+- Rastrillar un campo de maíz cosechado quita el aspecto de los restos que deja el cabezal maicero.
+- Funciona con cualquier cosechadora, cabezal, rastrillo y trituradora, y en multijugador.
+
+Los ajustes como la parte del cabezal, el ancho de la franja y los cultivos afectados se pueden cambiar en modSettings/FS25_CornStalkSpread.xml.
+]]></es>
+<it><![CDATA[
+Spargimento Stocchi di Mais.
+La paglia trinciata e gli stocchi di mais restano nel campo come materiale reale quando il trinciapaglia della mietitrebbia è attivo.
+
+- Mais: la maggior parte degli stocchi cade direttamente alla testata mentre taglia, il resto viene sparso in modo uniforme dietro la mietitrebbia.
+- Altre colture: la paglia trinciata viene sparsa in modo uniforme su una striscia larga 5 m dietro la mietitrebbia.
+- Stesso materiale e stessa quantità che la mietitrebbia lascerebbe in andana.
+- Le trinciatrici lasciano la paglia a terra, così puoi trebbiare, trinciare e poi ranghinarla in un'andana.
+- Ranghinare un campo di mais raccolto toglie l'aspetto dei residui lasciati dalla testata da mais.
+- Funziona con qualsiasi mietitrebbia, testata, ranghinatore e trinciatrice, e in multigiocatore.
+
+Impostazioni come la quota alla testata, la larghezza della striscia e le colture interessate si possono modificare in modSettings/FS25_CornStalkSpread.xml.
+]]></it>
+<pl><![CDATA[
+Rozrzucanie Łodyg Kukurydzy.
+Rozdrobniona słoma i łodygi kukurydzy zostają na polu jako prawdziwy materiał, gdy rozdrabniacz słomy kombajnu jest włączony.
+
+- Kukurydza: większość łodyg spada od razu przy przystawce podczas koszenia, reszta jest równo rozrzucana za kombajnem.
+- Inne uprawy: rozdrobniona słoma jest równo rozrzucana pasem o szerokości 5 m za kombajnem.
+- Ten sam materiał i ta sama ilość, jaką kombajn odłożyłby w pokosie.
+- Mulczery zostawiają słomę na ziemi, więc możesz zebrać plon, zmulczować pole, a potem zgrabić słomę w pokos.
+- Zgrabianie zebranego pola kukurydzy usuwa wygląd resztek pozostawionych przez przystawkę do kukurydzy.
+- Działa z każdym kombajnem, przystawką, zgrabiarką i mulczerem, także w trybie wieloosobowym.
+
+Ustawienia, takie jak udział przystawki, szerokość pasa i uprawy, których to dotyczy, można zmienić w modSettings/FS25_CornStalkSpread.xml.
+]]></pl>
+<cz><![CDATA[
+Rozhoz Kukuřičných Stonků.
+Nadrcená sláma a kukuřičné stonky zůstávají na poli jako skutečný materiál, když je zapnutá drtička slámy kombajnu.
+
+- Kukuřice: většina stonků padá přímo u adaptéru během sklizně, zbytek se rovnoměrně rozhodí za kombajnem.
+- Ostatní plodiny: nadrcená sláma se rovnoměrně rozhodí v pásu širokém 5 m za kombajnem.
+- Stejný materiál a stejné množství, jaké by kombajn uložil do řádku.
+- Mulčovače nechají slámu ležet, takže můžete sklízet, mulčovat a potom ji shrnout do řádku.
+- Shrnování sklizeného kukuřičného pole odstraní vzhled zbytků po kukuřičném adaptéru.
+- Funguje s jakýmkoli kombajnem, adaptérem, shrnovačem a mulčovačem i v multiplayeru.
+
+Nastavení jako podíl u adaptéru, šířku pásu a dotčené plodiny lze změnit v modSettings/FS25_CornStalkSpread.xml.
+]]></cz>
+<ru><![CDATA[
+Разбрасывание Стеблей Кукурузы.
+Измельчённая солома и стебли кукурузы остаются на поле как настоящий материал, когда измельчитель соломы комбайна включён.
+
+- Кукуруза: большая часть стеблей падает прямо у жатки во время среза, остальное равномерно разбрасывается позади комбайна.
+- Другие культуры: измельчённая солома равномерно разбрасывается полосой шириной 5 м позади комбайна.
+- Тот же материал и то же количество, которое комбайн уложил бы в валок.
+- Мульчеры оставляют солому на земле, поэтому можно убрать урожай, замульчировать поле, а затем сгрести солому в валок.
+- Сгребание на убранном кукурузном поле убирает вид остатков от кукурузной жатки.
+- Работает с любым комбайном, жаткой, граблями и мульчером, а также в мультиплеере.
+
+Настройки, такие как доля у жатки, ширина полосы и затрагиваемые культуры, можно изменить в modSettings/FS25_CornStalkSpread.xml.
+]]></ru>
+<br><![CDATA[
+Espalhamento de Palha de Milho.
+A palha picada e os talos de milho ficam no campo como material real quando o picador de palha da colheitadeira está ligado.
+
+- Milho: a maior parte dos talos cai direto na plataforma enquanto ela corta, o resto é espalhado de forma uniforme atrás da colheitadeira.
+- Outras culturas: a palha picada é espalhada de forma uniforme em uma faixa de 5 m de largura atrás da colheitadeira.
+- O mesmo material e a mesma quantidade que a colheitadeira deixaria em uma leira.
+- As trituradoras deixam a palha no chão, então você pode colher, triturar e depois enleirar a palha com o ancinho.
+- Enleirar um campo de milho colhido remove a aparência dos restos deixados pela plataforma de milho.
+- Funciona com qualquer colheitadeira, plataforma, ancinho e trituradora, e no multijogador.
+
+Configurações como a parte da plataforma, a largura da faixa e as culturas afetadas podem ser alteradas em modSettings/FS25_CornStalkSpread.xml.
+]]></br>
+<nl><![CDATA[
+Maisstengels Verspreiden.
+Gehakseld stro en maisstengels blijven als echt materiaal op het veld liggen wanneer de strohakselaar van de maaidorser aan staat.
+
+- Mais: het grootste deel van de stengels valt direct bij het maaibord tijdens het maaien, de rest wordt gelijkmatig achter de maaidorser verspreid.
+- Andere gewassen: gehakseld stro wordt gelijkmatig verspreid over een strook van 5 m breed achter de maaidorser.
+- Hetzelfde materiaal en dezelfde hoeveelheid die de maaidorser in een zwad zou leggen.
+- Klepelmaaiers laten het stro liggen, dus je kunt dorsen, klepelen en het daarna in een zwad harken.
+- Harken op een geoogst maisveld verwijdert het uiterlijk van de resten die het maisbord achterlaat.
+- Werkt met elke maaidorser, elk maaibord, elke hark en elke klepelmaaier, en in multiplayer.
+
+Instellingen zoals het aandeel bij het maaibord, de breedte van de strook en de gewassen waarvoor het geldt, kun je wijzigen in modSettings/FS25_CornStalkSpread.xml.
+]]></nl>
+<tr><![CDATA[
+Mısır Sapı Serpme.
+Biçerdöverin sap parçalayıcısı açıkken, parçalanmış saman ve mısır sapları tarlada gerçek malzeme olarak kalır.
+
+- Mısır: sapların çoğu tabla biçerken doğrudan tablanın olduğu yere düşer, kalanı biçerdöverin arkasına eşit şekilde serpilir.
+- Diğer ürünler: parçalanmış saman biçerdöverin arkasında 5 m genişliğinde bir şeride eşit şekilde serpilir.
+- Biçerdöverin namluya bırakacağı malzemenin ve miktarın aynısı.
+- Malçörler samanı yerde bırakır, böylece hasat edip malçlayabilir, sonra samanı tırmıkla namluya toplayabilirsin.
+- Hasat edilmiş mısır tarlasında tırmık çekmek, mısır tablasının bıraktığı kalıntı görünümünü kaldırır.
+- Her biçerdöver, tabla, tırmık ve malçörle ve çok oyunculu modda çalışır.
+
+Tabla payı, şerit genişliği ve etkilenen ürünler gibi ayarlar modSettings/FS25_CornStalkSpread.xml dosyasından değiştirilebilir.
+]]></tr>
+    </description>
+
+    <l10n filenamePrefix="translations/translation"/>
+    <iconFilename>icon_CornStalkSpread.dds</iconFilename>
+    <multiplayer supported="true" />
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/register.lua"/>
+    </extraSourceFiles>
+
+    <specializations>
+        <specialization name="cornStalkSpread" className="CornStalkSpread" filename="scripts/CornStalkSpread.lua"/>
+        <specialization name="cornStalkHeader" className="CornStalkHeader" filename="scripts/CornStalkHeader.lua"/>
+        <specialization name="cornStalkMulcher" className="CornStalkMulcher" filename="scripts/CornStalkMulcher.lua"/>
+        <specialization name="cornStalkRake" className="CornStalkRake" filename="scripts/CornStalkRake.lua"/>
+    </specializations>
+
+</modDesc>

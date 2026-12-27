@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<l10n>
+	<translationContributors></translationContributors>
+	<texts>
+		<text name="csp_modName" text="Mısır Sapı Serpme" />
+		<text name="csp_summary" text="Biçerdöverin sap parçalayıcısı açıkken, parçalanmış saman ve mısır sapları tarlada gerçek malzeme olarak kalır." />
+	</texts>
+</l10n>
